@@ -1,6 +1,12 @@
 # Alternatives — BTC Tomorrow: The Sharpest One-Line Call
 
-Main line (153 characters, 1 sentence):
+Main line (140 characters, 1 sentence):
+
+> BTC slides to $44,800 tomorrow as the Fed's hawkish hike path and a surging dollar keep risk off; the call dies if BTC closes above $47,900.
+
+## Previously submitted (v2, replaced)
+
+**153 characters** — submitted 2026-12-10 as 01a2602b-d299-7393-9448-3daeb4975418, commit 0edf9c6. Round 1 ranked it **2001 of 2812**. Replaced because its thesis is now dead twice over: it bet that an in-line November CPI print "keeps December rate-cut hopes alive", but on Dec 9 the Fed *raised* rates 25bp to 4.00–4.25% and signalled two or three more hikes in 2027 — rate-cut hopes are gone, not alive. And BTC has already fallen to $46,535, below the v2 line's own $47,500 invalidation, so the old call has already died in the market.
 
 > BTC rallies to $50,000 tomorrow as November CPI lands in line at 3.7% and keeps December rate-cut hopes alive; the call dies if BTC closes below $47,500.
 
@@ -10,16 +16,26 @@ Main line (153 characters, 1 sentence):
 
 > BTC slides to $45,900 tomorrow as a hot November CPI print kills December rate-cut hopes; the call dies if BTC closes above $49,000.
 
-## Ranked backups
+## Candidates considered for v3 (all verified 1 line, 1 sentence, ASCII, within 1–160 chars)
 
-1. **157 characters** — a tighter bull case on the same in-line print, with the core figure named:
-   > BTC closes at $49,400 tomorrow as an in-line November CPI print (core +0.2%) leaves December rate-cut bets intact; the call dies if BTC closes below $47,800.
+Winner (140 characters):
 
-2. **149 characters** — the "sell the news" bear case: the print was in line, so no new fuel, and BTC fades after running up into it:
-   > BTC slips to $46,800 tomorrow as traders sell the in-line November CPI print after the pre-release run-up; the call dies if BTC closes above $49,200.
+> BTC slides to $44,800 tomorrow as the Fed's hawkish hike path and a surging dollar keep risk off; the call dies if BTC closes above $47,900.
 
-3. **153 characters** — a bigger bull case with a year-end flows angle on the same in-line print:
-   > BTC jumps to $51,200 tomorrow as the in-line November CPI print (3.7%) clears the way for year-end dip-buying; the call dies if BTC closes below $47,500.
+1. **143 characters** — the contrarian bounce on spot ETF demand (US spot Bitcoin ETFs drew $339.91M net inflow on Dec 10 even as BTC fell). Runner-up: the inflow figure is real and specific, but it bets against the tape — BTC fell about 7% in a day, the dollar had its best day in months, and the Fed just signalled more hikes; a +5.1% bounce in one day is a bigger ask than the winner's -3.7% slide.
+   > BTC rebounds to $48,900 tomorrow as $340 million of spot ETF inflows absorb the Fed-driven sell-off; the call dies if BTC closes below $45,900.
 
-All counts verified with Python. Every alternative is one sentence, one exact
+2. **156 characters** — the leverage-flush bear case: 67% of Binance accounts were still long while the price fell, so a flush of leveraged dip-buyers drives the next leg down. Runner-up: same direction as the winner and a sharp positioning angle, but the Fed/DXY catalyst is the primary driver every market report names, and 156 characters is padded where the winner says it in 140.
+   > BTC falls to $44,500 tomorrow as leveraged dip-buyers get flushed with 67% of accounts still long into the slide; the call dies if BTC closes above $48,200.
+
+3. **135 characters** — the sticky-core-CPI bear case. Runner-up: core CPI at 2.9% year over year is real, but CPI is yesterday's news next to the live Fed hike path, and the "2.9%" decimal point breaks the clean one-sentence read.
+   > BTC drops to $45,100 tomorrow as sticky core CPI at 2.9% kills any hope of a 2027 Fed pivot; the call dies if BTC closes above $47,500.
+
+4. **151 characters** — the range/support-hold call: sellers exhaust into the $46,000 options support. Rejected: a $46,200 close is barely a move from $46,535, so the direction is muddled and the conviction is weak — it reads as noise, not a call.
+   > BTC closes at $46,200 tomorrow as sellers exhaust into the $46,000 options support after the Fed-hike flush; the call dies if BTC closes above $48,000.
+
+5. **152 characters** — a second ETF-inflow bounce variant. Rejected for the same reason as candidate 1, and its catalyst clause ("absorb the sell-off with $340 million of inflows in a day") is looser than candidate 1's.
+   > BTC bounces to $48,400 tomorrow as spot ETF buyers absorb the sell-off with $340 million of inflows in a day; the call dies if BTC closes below $45,800.
+
+All counts verified with Python. Every candidate is one sentence, one exact
 closing price, one catalyst, and one exact invalidation level.

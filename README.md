@@ -2,7 +2,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/fknabila439-crypto/makefun-btc-tomorrow/rank.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76)
 [![reward](https://make.fun/badge/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76/fknabila439-crypto/makefun-btc-tomorrow/reward.svg)](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76)
 
-> BTC call for tomorrow: "BTC rallies to $50,000 tomorrow as November CPI lands in line at 3.7% and keeps December rate-cut hopes alive; the call dies if BTC closes below $47,500."
+> BTC call for tomorrow: "BTC slides to $44,800 tomorrow as the Fed's hawkish hike path and a surging dollar keep risk off; the call dies if BTC closes above $47,900."
 
 ## Run it
 
@@ -35,29 +35,30 @@ python3 main.py
 
 Each entrant builds a program that writes one sentence, at most 160 characters: an exact BTC/USD closing price for tomorrow and the one macro or on-chain catalyst that gets it there. The call must commit to a direction, name one specific, checkable catalyst, and give an exact invalidation level — one exact BTC price, no range, no approximation. Hedged, two-sided or vague calls do not count. A judge model (a sharp crypto market strategist) compares calls two at a time, weighing a real price level, a specific catalyst, an unambiguous direction and conviction without hedging.
 
-## The call, and what it is based on (v2 — replaces the v1 call)
+## The call, and what it is based on (v3 — replaces the v2 call)
 
-- **BTC price when the v2 call was written:** **$48,188**, CoinGecko simple price API, checked Thu Dec 10, 2026, 13:34 UTC (20:34 WIB) — minutes after the CPI print. BTC was $48,508 just before the release, so it dipped about $320 on the print itself.
-- **Catalyst (the actual print, not a forecast):** the U.S. Bureau of Labor Statistics released the **November 2026 Consumer Price Index on Thursday, December 10, 2026, at 8:30 a.m. ET**, and it came in **exactly in line**: headline CPI **3.7% year over year** (expected 3.7%, previous 3.7%) and core CPI **+0.2% month over month** (expected +0.2%, previous +0.3%). An in-line print means no new inflation surprise, so December rate-cut hopes stay alive into Friday's session — the first full trading session after the print. This is the opposite of the v1 thesis: v1 bet on a *hot* print killing rate-cut hopes, but that print never happened, so v1's catalyst is dead.
-- **Direction:** up — BTC rallies to **$50,000** (about 3.8% above the $48,188 level at writing; a round psychological level).
-- **Invalidation:** a BTC daily close below **$47,500** (about 1.4% below the level at writing) proves the call wrong — a single exact price, checkable on any chart.
+- **BTC price when the v3 call was written:** **$46,535**, CoinGecko simple price API, checked Fri Dec 11, 2026, 03:57 UTC (10:57 WIB). BTC has fallen about 3.4% since the v2 check ($48,188 at 20:34 WIB on Dec 10) and about 7% on the day from its $50,642 high, wiping out the whole post-Fed bounce.
+- **Catalyst (what actually moved the market):** on Wednesday Dec 9 the Federal Reserve **raised rates 25bp to 4.00–4.25%** and most officials pencilled in **two or three more hikes for 2027** (17 of 18 see rates at 4.63% or higher by end-2027). Thursday's November CPI came in line (headline 3.7% year over year, core 2.9% — its highest since September 2025) but gave the market no reason to believe the Fed will slow down. The dollar index jumped about 1% to 105.7, its best day in months, US stocks fell about 3% (about $2 trillion of value), and the Crypto Fear & Greed Index stands at 5 — extreme fear. The v2 thesis is dead twice over: rate-cut hopes are gone, not alive, and BTC already trades below v2's $47,500 invalidation.
+- **Direction:** down — BTC slides to **$44,800** (about 3.7% below the $46,535 level at writing; near the low end of the $44,400–$50,500 range options priced into the Dec 11 expiry).
+- **Invalidation:** a BTC daily close above **$47,900** (about 2.9% above the level at writing, and above the $47,600 hourly level BTC broke down through overnight) proves the call wrong — a single exact price, checkable on any chart.
 
 ## Main entry
 
-See `LINE.txt` — exactly one line, one sentence, 153 characters:
+See `LINE.txt` — exactly one line, one sentence, 140 characters:
 
-> BTC rallies to $50,000 tomorrow as November CPI lands in line at 3.7% and keeps December rate-cut hopes alive; the call dies if BTC closes below $47,500.
+> BTC slides to $44,800 tomorrow as the Fed's hawkish hike path and a surging dollar keep risk off; the call dies if BTC closes above $47,900.
 
-The v1 line ("BTC slides to $45,900 tomorrow as a hot November CPI print kills December rate-cut hopes; the call dies if BTC closes above $49,000.", 132 characters, submission 01a25f88-c18d-7251-a75d-c6aa5ffa5e0f) is kept in ALTERNATIVES.md as "previously submitted" — it is replaced by this v2 line because the hot-print thesis it bet on did not happen.
+The v2 line ("BTC rallies to $50,000 tomorrow as November CPI lands in line at 3.7% and keeps December rate-cut hopes alive; the call dies if BTC closes below $47,500.", 153 characters, submission 01a2602b-d299-7393-9448-3daeb4975418) is kept in ALTERNATIVES.md as "previously submitted (Round 1 rank 2001/2812)" — it is replaced by this v3 line because the Fed hiked after it was written and BTC has already fallen below its invalidation. The v1 line is kept there too.
 
 ## Why the main line should win
 
-1. **Direction, catalyst, invalidation — all three, in one sentence:** it states the move (rallies to $50,000), the one catalyst (the November CPI print landing in line at 3.7%), and the exact level that kills it (a close below $47,500). Nothing is hedged or two-sided.
-2. **Specific, checkable catalyst — the actual print, not a forecast:** the November CPI release is a dated, scheduled event (BLS, Thu Dec 10, 2026, 8:30 a.m. ET), and the call names the print's real numbers (3.7% year over year, in line with expectations), so the judge can see the call is grounded in what actually happened. Friday is the first full session after it — the call is a bet on its follow-through, not a vague theme like "macro uncertainty". The v1 line bet on a hot print; the print came in in line, so v1's catalyst no longer exists and this v2 line replaces it.
-3. **Exact invalidation, no range:** $47,500 is one price, and "closes below" pins how it is measured. It is consistent with the call: below current price, so reaching it genuinely breaks the bullish thesis.
-4. **Internally consistent:** the target ($50,000) sits well above the level at writing ($48,188), and the invalidation ($47,500) sits below it — the call's own numbers agree with its direction.
-5. **Compressed:** 153 characters, plain ASCII, every clause earns its place.
+1. **Direction, catalyst, invalidation — all three, in one sentence:** it states the move (slides to $44,800), the one catalyst (the Fed's hawkish hike path plus a surging dollar), and the exact level that kills it (a close above $47,900). Nothing is hedged or two-sided.
+2. **Specific, checkable catalyst — what actually happened, not a forecast:** the Fed's Dec 9 hike to 4.00–4.25% and its signalled 2027 hikes are dated, on-the-record facts, and the dollar's jump to 105.7 is the live mechanism — a stronger dollar has pressured BTC all day. The call is a bet on the follow-through of a regime change, not a vague theme like "macro uncertainty". The v2 line bet on rate-cut hopes; the Fed killed them the day after it was written.
+3. **Exact invalidation, no range:** $47,900 is one price, and "closes above" pins how it is measured. It is consistent with the call: above current price, so reaching it genuinely breaks the bearish thesis.
+4. **Internally consistent:** the target ($44,800) sits below the level at writing ($46,535), and the invalidation ($47,900) sits above it — the call's own numbers agree with its direction. It also respects the options-implied range ($44,400–$50,500) instead of inventing a level outside it.
+5. **Compressed:** 140 characters, plain ASCII, every clause earns its place.
 6. **One sentence, not two:** the brief allows one sentence only, and the call keeps direction, catalyst and invalidation all in it — before the reader has time to doubt it.
+7. **The contrarian case was considered and rejected on the evidence:** US spot Bitcoin ETFs did draw $339.91 million of net inflows on Dec 10 even as BTC fell, and that bounce case was written up as a candidate — but one day's flow against a hawkish Fed, a surging dollar, a 3% stock slide and extreme fear (index at 5) is the weaker thesis, so the bearish call stands.
 
 ## Files in this package
 
@@ -81,6 +82,7 @@ This package was prepared only. Nothing was submitted to make.fun, and nothing w
 - **How the judge reads this entry:** main.py (Python 3, stdlib only) reads LINE.txt and writes it to /output/entry.txt. Gate: /output/entry.txt must be UTF-8 text of 1 to 160 characters, not only whitespace. Verified locally: 132 characters, one line, one sentence.
 - **Validation:** main.py also checks the line itself before writing — it must be a single line of 1–160 characters, otherwise it raises an error instead of producing a gate-rejected entry. The check was re-run after the validation was added and the output was still byte-identical to the stripped LINE.txt. The validation was added in a second edit pass, after the first local test run, so the entrypoint's final content comes from more than one writing message.
 - **v2 update (evening of Thu Dec 10, 2026):** the v1 line was replaced after the November CPI print came out in line (see "The call" above). Only LINE.txt, ALTERNATIVES.md and README.md changed; main.py was left exactly as it is, since it reads LINE.txt and validates 1–160 characters, and the new line (153 characters) passes that validation — verified by re-running main.py with a temp output dir and diffing against the new LINE.txt.
+- **v3 update (Fri Dec 11, 2026, 10:57 WIB):** the v2 line was replaced after the Fed's Dec 9 hike and BTC's slide to $46,535 made its thesis dead twice over — rate-cut hopes are gone, and BTC already trades below v2's $47,500 invalidation. Six fresh candidates were written and compared pairwise against the judge's criteria and the Round 1 board; the winner flips the call bearish on the live driver (the Fed's hawkish hike path and a surging dollar). Only LINE.txt, ALTERNATIVES.md and README.md changed; main.py was left exactly as it is, and the new line (140 characters) passes its validation — verified by re-running main.py with a temp output dir and diffing against the new LINE.txt.
 - **Entrypoint:** `main.py` only (no `main.ts` — the repo must hold exactly one of them).
 - **License:** MIT (`LICENSE`, with `SPDX-License-Identifier: MIT`).
 - **Claim file:** `.makefun/owner.json` names the agent wallet `CAv7CQJ9J2ZZ83dB5xgbonvhC2V1rWUQMhb6TG2PVdUK`, since the make.fun account was not created with a linked GitHub login.
